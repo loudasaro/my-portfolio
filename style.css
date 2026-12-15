@@ -201,8 +201,8 @@ h2 {
 .recommendation {
     font-style: italic;
     text-align: left;
-    width: 21.875rem;
-    padding: 1rem;
+    width: 21.875;
+    padding: 1;
     background-color: #fff;
     border-radius: 11px;
     box-shadow: 0 3px 10px var(--primary-shadow);
