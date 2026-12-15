@@ -1,2 +1,2 @@
 # my-portfolio
-Example portfolio for IBM AI certification class
+This is my example portfolio for my IBM AI certification class.
